@@ -1,0 +1,6 @@
+{
+  "name": "PRSA Store",
+  "description": "Store inventory management app for Depa Private Villa with point-and-speak Live API and Nano Banana AI photo editing.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

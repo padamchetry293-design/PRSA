@@ -1,0 +1,31 @@
+<resources>
+    <string name="app_name">PRSA Store</string>
+    <string name="brand_prsa">PRSA</string>
+    <string name="brand_subtitle">STORE MANAGEMENT APP</string>
+    <string name="brand_site">Depa - Private Villa, Compound MBZ</string>
+    <string name="brand_incharge">Store Incharge: Anowar Hossain</string>
+    <string name="lock_password_label">Enter Password</string>
+    <string name="lock_unlock_button">Unlock PRSA App</string>
+    <string name="lock_default_hint">Default Password: Depa@1310</string>
+    <string name="lock_action">Lock</string>
+    <string name="tab_stock">Stock</string>
+    <string name="tab_receive">Receive</string>
+    <string name="tab_issue">Issue</string>
+    <string name="tab_ai_studio">Point &amp; AI</string>
+    <string name="tab_history">History</string>
+    <string name="whatsapp_alert_cta">WhatsApp Low Stock Alert (&lt; 5)</string>
+    <string name="all_stock_ok">All stock levels are healthy (5 or above).</string>
+    <string name="ai_firebase_notice">AI features require Firebase. Connect Firebase AI Logic to enable real Gemini Live API voice and Nano Banana photo edits. Preview responses below are labeled samples.</string>
+    <string name="ai_sample_badge">SAMPLE PREVIEW • FIREBASE REQUIRED</string>
+    <string name="cd_app_logo">PRSA Store Logo</string>
+    <string name="cd_lock_app">Lock PRSA Store App</string>
+    <string name="cd_settings">Open Settings</string>
+    <string name="cd_back">Navigate Back</string>
+    <string name="cd_clear_signature">Clear Signature</string>
+    <string name="cd_voice_mic">Toggle Live Voice Input</string>
+    <string name="cd_selected_photo">Selected photo for point and speak editing</string>
+    <string name="cd_result_photo">Preview edited result image</string>
+    <string name="settings_title">Store Settings</string>
+    <string name="add_item_title">Add New Item</string>
+    <string name="empty_history">No transactions recorded yet. Receive or issue stock to see entries here.</string>
+</resources>
